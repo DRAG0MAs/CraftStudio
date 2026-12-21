@@ -1,27 +1,26 @@
 # Craft Studio
 
-Создавайте рецепты для верстака, печи и камнереза прямо в Minecraft. В версии 0.10.0 редактор предупреждает о совпадениях с другими рецептами. Можно сохранять черновики, применять несколько рецептов сразу и восстанавливать предыдущие варианты из архива.
+Craft Studio lets you change crafting, smelting, and stonecutting recipes while you're playing Minecraft. Run `/studio` to open the editor, pick a workstation, and set the ingredients and output.
 
-**[Скачать Craft Studio 0.10.0](https://github.com/DRAG0MAs/CraftStudio/raw/refs/heads/main/craftstudio-0.10.0.jar)** · Minecraft Java 1.21.1 · NeoForge 21.1.249 · Java 21
+**[Download Craft Studio 0.10.0](https://github.com/DRAG0MAs/CraftStudio/raw/refs/heads/main/craftstudio-0.10.0.jar)** for Minecraft Java 1.21.1 · NeoForge 21.1.249 · Java 21
 
-## Установка
+## Installation
 
-1. Установите NeoForge для Minecraft 1.21.1 и закройте игру.
-2. Скачайте один JAR и положите его в папку `mods` вашей сборки. При обновлении уберите старый JAR Craft Studio.
-3. Для сетевой игры установите ту же версию мода на клиент и сервер.
-4. Запустите игру с NeoForge и войдите в мир.
+Close Minecraft and drop the JAR into your instance's `mods` folder. If you're updating, remove the old Craft Studio JAR first. For multiplayer, install the same version on the server and on each player's client.
 
-## Первый рецепт в 0.10.0
+## Making your first recipe
 
-Откройте редактор командой `/studio`. Для записи рецептов нужен уровень прав 2. В одиночном мире включите команды.
+You'll need permission level 2 to save recipes. In singleplayer, enable commands for your world.
 
-Выберите верстак, печь или камнерез, задайте ингредиенты и результат. Нажмите **«В черновики»**, чтобы сохранить рецепт без перезагрузки данных, или **«Применить»**, чтобы загрузить его в игру.
+Try a simple stonecutting recipe first. Open `/studio`, select the stonecutter, and choose one input block and the item you want back. Apply the recipe, then take the block to a stonecutter to try it out.
 
-Проверьте результат в разделе **«Мои рецепты» → «Активные»**. Чтобы вернуть прежний вариант, откройте **«Архив»**, нажмите **«Восстановить»** и примените созданный черновик.
+If you're tweaking a whole set of recipes, save them as drafts and apply them together. In 0.10.0, the editor warns you about matching recipes. If you have two drafts that replace the same item’s recipe, apply just one of them.
 
-## Предыдущие версии
+You can also bring back an older recipe from the archive. Restoring it creates a draft, so you can check it before you apply it again.
 
-Все сборки ниже предназначены для Minecraft Java 1.21.1. Возможности ранних версий могут отличаться.
+## Older versions
+
+These builds are all for Minecraft Java 1.21.1. If you're joining a server, grab the version it uses.
 
 - [Craft Studio 0.9.0](https://github.com/DRAG0MAs/CraftStudio/raw/refs/heads/main/craftstudio-0.9.0.jar)
 - [Craft Studio 0.8.0](https://github.com/DRAG0MAs/CraftStudio/raw/refs/heads/main/craftstudio-0.8.0.jar)
