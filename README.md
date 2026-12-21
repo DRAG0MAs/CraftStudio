@@ -2,7 +2,7 @@
 
 Craft Studio lets you change crafting, smelting, and stonecutting recipes while you're playing Minecraft. Run `/studio` to open the editor, pick a workstation, and set the ingredients and output.
 
-**[Download Craft Studio 0.10.0](https://github.com/DRAG0MAs/CraftStudio/raw/refs/heads/main/craftstudio-0.10.0.jar)** for Minecraft Java 1.21.1 · NeoForge 21.1.249 · Java 21
+**[Download Craft Studio 0.10.0](https://github.com/DRAG0MAs/CraftStudio/releases/download/v0.10.0/craftstudio-0.10.0.jar)** for Minecraft Java 1.21.1 · NeoForge 21.1.249 · Java 21
 
 ## Installation
 
@@ -22,12 +22,13 @@ You can also bring back an older recipe from the archive. Restoring it creates a
 
 These builds are all for Minecraft Java 1.21.1. If you're joining a server, grab the version it uses.
 
-- [Craft Studio 0.9.0](https://github.com/DRAG0MAs/CraftStudio/raw/refs/heads/main/craftstudio-0.9.0.jar)
-- [Craft Studio 0.8.0](https://github.com/DRAG0MAs/CraftStudio/raw/refs/heads/main/craftstudio-0.8.0.jar)
-- [Craft Studio 0.7.0](https://github.com/DRAG0MAs/CraftStudio/raw/refs/heads/main/craftstudio-0.7.0.jar)
-- [Craft Studio 0.6.0](https://github.com/DRAG0MAs/CraftStudio/raw/refs/heads/main/craftstudio-0.6.0.jar)
-- [Craft Studio 0.5.0](https://github.com/DRAG0MAs/CraftStudio/raw/refs/heads/main/craftstudio-0.5.0.jar)
-- [Craft Studio 0.4.0](https://github.com/DRAG0MAs/CraftStudio/raw/refs/heads/main/craftstudio-0.4.0.jar)
-- [Craft Studio 0.3.0](https://github.com/DRAG0MAs/CraftStudio/raw/refs/heads/main/craftstudio-0.3.0.jar)
-- [Craft Studio 0.2.0](https://github.com/DRAG0MAs/CraftStudio/raw/refs/heads/main/craftstudio-0.2.0.jar)
-- [Craft Studio 0.1.0](https://github.com/DRAG0MAs/CraftStudio/raw/refs/heads/main/craftstudio-0.1.0.jar)
+- [Craft Studio 0.9.0](https://github.com/DRAG0MAs/CraftStudio/releases/download/v0.9.0/craftstudio-0.9.0.jar)
+- [Craft Studio 0.8.0](https://github.com/DRAG0MAs/CraftStudio/releases/download/v0.8.0/craftstudio-0.8.0.jar)
+- [Craft Studio 0.7.0](https://github.com/DRAG0MAs/CraftStudio/releases/download/v0.7.0/craftstudio-0.7.0.jar)
+- [Craft Studio 0.6.0](https://github.com/DRAG0MAs/CraftStudio/releases/download/v0.6.0/craftstudio-0.6.0.jar)
+- [Craft Studio 0.5.0](https://github.com/DRAG0MAs/CraftStudio/releases/download/v0.5.0/craftstudio-0.5.0.jar)
+- [Craft Studio 0.4.0](https://github.com/DRAG0MAs/CraftStudio/releases/download/v0.4.0/craftstudio-0.4.0.jar)
+- [Craft Studio 0.3.0](https://github.com/DRAG0MAs/CraftStudio/releases/download/v0.3.0/craftstudio-0.3.0.jar)
+- [Craft Studio 0.2.0](https://github.com/DRAG0MAs/CraftStudio/releases/download/v0.2.0/craftstudio-0.2.0.jar)
+- [Craft Studio 0.1.0](https://github.com/DRAG0MAs/CraftStudio/releases/download/v0.1.0/craftstudio-0.1.0.jar)
+
